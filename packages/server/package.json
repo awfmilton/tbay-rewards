@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "author": "Alexander Milton <awfmilton@gmail.com>",
-  "license": "MPL-2.0",
+  "license": "SEE LICENSE IN LICENSE",
   "type": "module",
   "main": "dist/index.js",
   "scripts": {

@@ -184,4 +184,4 @@ the suite drops and recreates its schema on every run.
 
 ## Licence
 
-Mozilla Public License 2.0 (MPL-2.0). Copyright (c) Alexander Milton. See [LICENSE](LICENSE).
+Proprietary. Copyright (c) 2026 Alexander Milton. All rights reserved. Using, copying or modifying this software requires a commercial licence from [tbay.tk](https://tbay.tk/); see [LICENSE](LICENSE). Versions published before December 10, 2026 under the Mozilla Public License 2.0 keep that licence for those who received them.

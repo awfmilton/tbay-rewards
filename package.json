@@ -4,7 +4,7 @@
   "private": true,
   "description": "TBAY Rewards — unified marketing automation, analytics and token-backed loyalty platform",
   "author": "Alexander Milton <awfmilton@gmail.com>",
-  "license": "MPL-2.0",
+  "license": "SEE LICENSE IN LICENSE",
   "workspaces": [
     "packages/server"
   ],
