@@ -2,10 +2,22 @@ tbay rewards software licence
 
 Copyright (c) 2026 Alexander Milton. All rights reserved.
 
+0. WordPress code is licensed under the GNU General Public License
+
+The PHP files (files ending in .php) in the following folders run inside WordPress, and are licensed under the
+GNU General Public License, version 2, or (at your option) any later version (the "WordPress Code"). The full
+text of that licence is in LICENSE-GPL-2.0.
+
+    packages/wordpress-plugin/tbay-rewards/
+
+Every other file in this repository, including JavaScript, CSS, images, fonts and other assets, backend services,
+scripts that are not PHP, tests and documentation, even when it is inside one of those folders, is NOT licensed
+under the GPL. It is covered by the rest of this licence.
+
 1. Ownership
 
 This software, including its source code, compiled code, documentation, designs, templates, artwork and the other
-files in this repository (the "Software"), is owned by Alexander Milton (the "Owner") and is protected by copyright.
+files in this repository (the "Software", which does not include the WordPress Code described in section 0), is owned by Alexander Milton (the "Owner") and is protected by copyright.
 
 2. No rights without a Commercial Licence
 

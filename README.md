@@ -184,4 +184,4 @@ the suite drops and recreates its schema on every run.
 
 ## Licence
 
-Proprietary. Copyright (c) 2026 Alexander Milton. All rights reserved. Using, copying or modifying this software requires a commercial licence from [tbay.tk](https://tbay.tk/); see [LICENSE](LICENSE). Versions published before December 10, 2026 under the Mozilla Public License 2.0 keep that licence for those who received them.
+Proprietary. Copyright (c) 2026 Alexander Milton. All rights reserved. The PHP code that runs inside WordPress is licensed under the GNU GPL v2 or later (see LICENSE and LICENSE-GPL-2.0); everything else is proprietary. Using, copying or modifying this software requires a commercial licence from [tbay.tk](https://tbay.tk/); see [LICENSE](LICENSE). Versions published before December 10, 2026 under the Mozilla Public License 2.0 keep that licence for those who received them.

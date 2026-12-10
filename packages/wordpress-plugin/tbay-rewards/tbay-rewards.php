@@ -8,8 +8,8 @@
  * Requires PHP:      8.1
  * Author:            Alexander Milton
  * Author URI:        https://github.com/awfmilton
- * License:           Proprietary
- * License URI:       https://tbay.tk/
+ * License:           GPLv2 or later (PHP only; CSS, JavaScript and images are proprietary, see LICENSE)
+ * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain:       tbay-rewards
  * Domain Path:       /languages
  *
